@@ -1,6 +1,6 @@
 {
   "fecha": "2026-12-16",
-  "generado_ts": "2026-12-16T04:55:06",
+  "generado_ts": "2026-12-16T20:07:26",
   "fuentes_estado": {
     "bora": "ok",
     "noticias": "ok"
@@ -18,7 +18,7 @@
       "rubro": "RESOLUCIONES",
       "extracto": "ARTÍCULO 1°.- Autorízase la desvinculación como AGENTE GENERADOR del MERCADO ELÉCTRICO MAYORISTA (MEM) a la firma VIENTOS LAS PASTURAS SOCIEDAD ANÓNIMA (VIENTOS LAS PASTURAS S.A.), para su Parque Eólico Vientos las Pasturas de CINCUENTA MEGAVATIOS (50 MW) de potencia nominal, ubicada en el Departamento Coronel Rosales, Provincia de BUENOS AIRES a partir del 1° de mayo de 2027.",
       "estado": "error",
-      "error": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci4ornBchNNJ65bVHBrYz, path: /v1/messages, type: invalid_request_error)"
+      "error": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci61RpVURmiAcqd7ijzkP, path: /v1/messages, type: invalid_request_error)"
     },
     {
       "id": "resol-2026-90-apn-orsna-mec",
@@ -32,7 +32,7 @@
       "rubro": "RESOLUCIONES",
       "extracto": "ARTÍCULO 1°.- Dejar sin efecto el Reglamento “Mecanismos para la Revisión de la Proyección Financiera de Ingresos y Egresos de la Concesión” aprobado por la Resolución ORSNA N° 111/2008, sin perjuicio de lo dispuesto en el artículo 3° de la presente.",
       "estado": "error",
-      "error": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci4ornnaNswheJyG1rnjr, path: /v1/messages, type: invalid_request_error)"
+      "error": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci61RqKaZXxgnKSoEwm1N, path: /v1/messages, type: invalid_request_error)"
     },
     {
       "id": "di-2026-11-apn-gct-anpyn",
@@ -46,77 +46,21 @@
       "rubro": "DISPOSICIONES",
       "extracto": "ARTÍCULO 1º.- Categorízase como de MODERADA INCIDENCIA AMBIENTAL, en los términos de los artículos 8º, 9º, 11 y 14 del Anexo I de la Resolución ANPYN Nº 64 de fecha 30 de octubre de 2026, al proyecto denominado “Dragado de mantenimiento de las cuencas de sedimentación del Canal Ingeniero Emilio Mitre”, presentado por VÍA NAVEGABLE ARGENTINA S.A. mediante Declaración Jurada RE-2026-116944186-APN-DGDYD#JGM en el marco del Expediente N.º EX-2026-116944349-APN-DGDYD#JGM.",
       "estado": "error",
-      "error": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci4oroBtV6Kp1aqA4KEwN, path: /v1/messages, type: invalid_request_error)"
+      "error": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci61RqvoBUHMdLZHsRb4u, path: /v1/messages, type: invalid_request_error)"
     },
     {
-      "id": "9e511c38d9",
-      "tipo": "noticia",
-      "norma_id": "NOTICIA · YPF",
-      "emisor": "Ambito",
-      "epigrafe": "YPF presenta cuatro nuevos RIGI y amplía Argentina LNG: completa portfolio de inversiones por u$s189.000 millones",
-      "fecha_bo": "2026-12-14",
-      "url_fuente": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPQUw0UkQyYXlQZmJIdmFlR1ZDXy1ZMGFVcE05c1JEYmpiamtrZGJBS2RPOWdOeVVPeUxjekZiN0d0MDVkZDFpd1J5c0xudzhTVDM5dXhDRmlXWmZBVGZMLUtGcTRvNnpfTzByQmRnSjVkcldjUVZDQlhZRndmRmtEcm5LdHBObVdydThIaDlDTjBya2M0UFJNTnlmcG5QbTRPa0d5NmVOR3U2N05QSnZ3ZDJ4Yy1STmJ4N2JhOWpjUE9MT1BEMFF2Zmo3d01xUlVMbmtsNklTdmZOWEk?oc=5",
-      "codigo": "9e511c38d9",
-      "rubro": "NOTICIA",
-      "extracto": null,
-      "estado": "error",
-      "error": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci4oroawmmriiVCCpNmYz, path: /v1/messages, type: invalid_request_error)"
-    },
-    {
-      "id": "adf85e2585",
-      "tipo": "noticia",
-      "norma_id": "NOTICIA · YPF",
-      "emisor": "Infobae",
-      "epigrafe": "YPF y Shell presentarán un RIGI por USD 23.000 millones: cómo será la inversión conjunta",
-      "fecha_bo": "2026-12-14",
-      "url_fuente": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPSWw0TlNlaXk2SEx1d1FyZC1Kb2xpOUlnMEV1Qk1lcjdodUdCbC1Gb2I2SmxJVTBjakdDdGJWc2R1QmZId3dkWDQ2VVp0NG90ZUtLSGhDWHJJY1NNcmVCX2UzeE80cTlQSjc1Mkltd1IySEQ4blYzM3lNM2tOcGRzU1czbkwtTGYybVZsRlprNFFHdHU4S2cwWWhLREFWLUlnRHIyR3UtMXRtNktaOW0yRERXWHBRWHV3YzZRM00wcjlGbGtlYldtNW1jSdIB5gFBVV95cUxOcWR2SWh4bi1tMmMwTnRpTlAwbVFjTTNYT3JrcVYxejhXNlZVM25JVU9Sa3RkUzItM0NETEhqQnpyWnkzSHF6STEweHA4Rk81ck9oaUcxUVFMMVRrOVNNRzhVb1VVbnE2LUFvYTNHaVpJRmM5LTZnckVTbzVpTGxHUGxrYjE1bXRRaGM4Z0c3dS1MMlJMUkVvUHRpM29zMVZwR3l0X3EzeUloNC1tb0pjcWFkYjBIaVZpcFMxamR2QVlxcEJMV1RUdk1EU0JWb1hCSjNiQjRYajlUOU9QWVJ0Mng1TEFPQQ?oc=5",
-      "codigo": "adf85e2585",
-      "rubro": "NOTICIA",
-      "extracto": null,
-      "estado": "error",
-      "error": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci4orozWH3HK9X8F93jst, path: /v1/messages, type: invalid_request_error)"
-    },
-    {
-      "id": "12ef249907",
+      "id": "7bde93a94c",
       "tipo": "noticia",
       "norma_id": "NOTICIA · YPF",
       "emisor": "Clarin.com",
-      "epigrafe": "YPF, Shell y Pluspetrol preparan un RIGI en Vaca Muerta por US$ 23.000 millones",
-      "fecha_bo": "2026-12-14",
-      "url_fuente": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOQ2xpUm84aVQzU2l6MWY4d0h4d2JOWXFCR25iWWM0dm14a3R6RENXRlFnWlY5QU5KYWJ0NUtoZTdqWlRYRnV2YVFhbGQzaXJyMXJpQzMzeEJaNmw4U3JWb19ITUEyVnhHUkROaTFhTnlXQlJOV0ZtWmVsa2I2aG5OV3R6N3BCU1U1bDF2WXR1bEJPUGtHSzBXb1VCN1RoNVdHS2gyRDV6dDlVY2JZNnpMbVdzSVB1RG5taS1PVDZJSzE2R2pYdjNrUlpPUllSdEkxMDdVdk80bW9EZw?oc=5",
-      "codigo": "12ef249907",
+      "epigrafe": "El mameluco de Milei y las zapatillas de Marín: YPF se asocia con dos marcas para lanzar ropa y calzado oficial de la petrolera",
+      "fecha_bo": "2026-12-16",
+      "url_fuente": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQUy1QV2FVbkZxekRkVFBaTUlvVzZkTnItbzV2MlVLZUtLcFk5eE1zTTFCbzJZal9oMnpNUl9yYjVDRUkzSFpqZTFNRDNiQzE5Q1RhZmdudmlnTkoxRGppZFljVmMycUk3N19rQ1lOQ3F1TmN2V3pYMi1sZ1FQeTBxYmpjNEgwY3NTcEtmQk5fblRjZTZHVzYza3I2eE42WDd4cVJ0UFFmTGpBc3c5RW9FTERqQWpXaEFOZWV5S09QRTFzTmNqa2FqLVJNejc3Rmt4dHYzTWpJTENTSFl5UEJv?oc=5",
+      "codigo": "7bde93a94c",
       "rubro": "NOTICIA",
       "extracto": null,
       "estado": "error",
-      "error": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci4orpT3ACU8gvuex4udb, path: /v1/messages, type: invalid_request_error)"
-    },
-    {
-      "id": "750386b472",
-      "tipo": "noticia",
-      "norma_id": "NOTICIA · YPF",
-      "emisor": "Diario El Día de La Plata",
-      "epigrafe": "Bomberos Voluntarios de Berisso recibieron una autobomba donada por YPF",
-      "fecha_bo": "2026-12-15",
-      "url_fuente": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQN2JlNmRqSEUzUVFyX1ZvU2RKNmJhSUpCUVdubzBfTl9IX3hGUjA3ODZjWHdlMWpkU01SeXMtRm5ic0pvbkItQktFMUxxUVdwNVVvcFM2RjRuOWI1cF9IcFFveXRRZ1dwYnpoaGpTSGNtUUV6N2pBTjltTjJLdjZwM3ZJLXhXTVF4bTUxZnJoSTVVV1QweXhGRnRxVUtBaDdfcDBic3NLcU16N0kyWVBPQklzS3Ytd0FwRWo3Z1pYWUsydw?oc=5",
-      "codigo": "750386b472",
-      "rubro": "NOTICIA",
-      "extracto": null,
-      "estado": "error",
-      "error": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci4orpqcGKCbL8dvDRGtk, path: /v1/messages, type: invalid_request_error)"
-    },
-    {
-      "id": "1247fa844b",
-      "tipo": "noticia",
-      "norma_id": "NOTICIA · YPF",
-      "emisor": "Lmneuquen.com",
-      "epigrafe": "Otro récord en Vaca Muerta: YPF informó que un pozo superó los 8,6 kilómetros",
-      "fecha_bo": "2026-12-15",
-      "url_fuente": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNSVJNYnZxcnFzYVhoVXEzdnljUnJfeW9nSjU0S2N6QmdIeHNvS3dEcDJIblU2N25pWFBDa184dWNTQy1qbUxOX2I1b2dqRlc2Nks5dTM0Mk1qMFZqNXJRcDFxdWtkYmtmMHhnUTZNZWktVEZQY0lqcEMwTjlKRnNqRUU5dDRVcVNDV1hFNW9WRDlzM1NxQkZWUl92UWpXSnAtRlJJVW5WRm9TSndXN3NYc0FIVUhSWjlKbGMzRdIBwgFBVV95cUxQYXNoLXZ0QUsyVUVlekZrVGZfX0NMRFR2dTRjZ0ZFdkcwUE5EOUJ6SnpsQkltUDI4bnhjTXVlZlVqbUUzMHZEZFlGTEhya1VkamhSOC1iSXlYZ0p0b2lUU21ybzBCZndZS2dVWVFPSFZySW5xMHdqdEkxS1NkMVNsUUVOTldXeUp1S3Nob3VSLTc0Z1RDZVZZSTJTX3BuNkRUQWUxQVdkTWNQRzdDN0g4OUJ6aVRPWk12REs1NThnOVM2QQ?oc=5",
-      "codigo": "1247fa844b",
-      "rubro": "NOTICIA",
-      "extracto": null,
-      "estado": "error",
-      "error": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci4orqGu45BosPEXtqKob, path: /v1/messages, type: invalid_request_error)"
+      "error": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci61RrW2HY1qzyd6TBJaQ, path: /v1/messages, type: invalid_request_error)"
     },
     {
       "id": "48926e434f",
@@ -130,7 +74,63 @@
       "rubro": "NOTICIA",
       "extracto": null,
       "estado": "error",
-      "error": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci4orqgxGcChVBBPKpFoB, path: /v1/messages, type: invalid_request_error)"
+      "error": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci61Rs9DkvCU8E6FaUVzT, path: /v1/messages, type: invalid_request_error)"
+    },
+    {
+      "id": "2302394bb3",
+      "tipo": "noticia",
+      "norma_id": "NOTICIA · YPF",
+      "emisor": "Lmneuquen.com",
+      "epigrafe": "YPF convocó a empresas neuquinas para ampliar su red de proveedores en Vaca Muerta",
+      "fecha_bo": "2026-12-16",
+      "url_fuente": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOel9zWnEwSUZwblZfckVYMzJCTHJnN0hkMVJiTExRYTJJYlBmeUVGVkFvbGNHYUtTN3VDQXUtTzJVQmNpQzhWYTYxZXluRkRmU28yeVVhUlFnWE9rMjQ1UWpaZ2IwTl9GcjNKUFlCcWl3T0dLcTZqUFJ6d1dQRzU2UnNKX0REd2ZfTjNDM2dWRFU0MlIxM2d2M3dEWWVIME9hV2lmczUxZFg3LTZDRUNIWmVpc2vSAboBQVVfeXFMUHB0UUc3OENxQ2g3QVNsbnRXYVlMTFdWbGVkYkVILXpwQVVtUEJoM002cG1JWVd5SFBlcUdFR085N0wwV2F6V2dxV1hqQUJiTWFjd2dsd29PYURxSl8wUDFnQklvQTA0VzlQS3YydzJockNsMVFGMmE1SHg5clFUZTF1YUdNUlFTVGlVOWhPa1BUbGlPQjYweHd4ck1vWGg2eEljSTVQV1pQNHRkUGdKekIwNUIzNks5NW5B?oc=5",
+      "codigo": "2302394bb3",
+      "rubro": "NOTICIA",
+      "extracto": null,
+      "estado": "error",
+      "error": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci61RskBoXnwMKwMwVw3w, path: /v1/messages, type: invalid_request_error)"
+    },
+    {
+      "id": "9f79ee2431",
+      "tipo": "noticia",
+      "norma_id": "NOTICIA · YPF",
+      "emisor": "Bloomberg Línea",
+      "epigrafe": "YPF se plantea reanudar importaciones de petróleo tras una pausa de nueve años",
+      "fecha_bo": "2026-12-16",
+      "url_fuente": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPOGZzS3dkU3FDRGZJeVJ0S3Q2Nm9Mcm9xcGdkZTdHZGVBYVpYRVhyMDVVNFhwbDhqdURzbENnT2w1dzhCaWppcDhXMGViY3N5VElpTkV2M09VXzRNSl9MU0pBZEdlV3ZzRnBxb3E1UDlZUXJJNC1HZVhDVHNTRGduTVI2M2FYamJoU284ZTBnRXMzbS1FX01ENnY5ZzdLWkprcVJwNmYzYW81MkxvVFZHUlZtTlhCTm5hbjdzZEMzV3dPUE5jSHlqVC1aUXdvSVdUUlIxUNIB6AFBVV95cUxORTNfd0NSbXZmTTFIRllTek0yU01janJHV0Z0b3BWczdvTVdqMzRJVVlNYXpKc1RJbUpiX21LWUNuWlUySXdWTklnaFFtVEJDV2c5VS1yUTBSN2R2a0ZkYjVzY1dKbXdNTjhJZE1VTUQxbXBCYzJYemhhLVRkN2NnMlpMdHZuanZhQWExNDMyNnR0NzNTaC1mRDB6UWl3WlVhZDZwQkYwZFNsT3R2OEY4VXFISEd2UUZYZWpENGtsR1pXMVBrY0cxS0Jxb1AxVXhLdDloLTl1V2FHeVR3UHZqaDNuUmJ6ZXJR?oc=5",
+      "codigo": "9f79ee2431",
+      "rubro": "NOTICIA",
+      "extracto": null,
+      "estado": "error",
+      "error": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci61RtSbkRWMNtJ8Qn4pi, path: /v1/messages, type: invalid_request_error)"
+    },
+    {
+      "id": "1247fa844b",
+      "tipo": "noticia",
+      "norma_id": "NOTICIA · YPF",
+      "emisor": "Lmneuquen.com",
+      "epigrafe": "Otro récord en Vaca Muerta: YPF informó que un pozo superó los 8,6 kilómetros",
+      "fecha_bo": "2026-12-15",
+      "url_fuente": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNSVJNYnZxcnFzYVhoVXEzdnljUnJfeW9nSjU0S2N6QmdIeHNvS3dEcDJIblU2N25pWFBDa184dWNTQy1qbUxOX2I1b2dqRlc2Nks5dTM0Mk1qMFZqNXJRcDFxdWtkYmtmMHhnUTZNZWktVEZQY0lqcEMwTjlKRnNqRUU5dDRVcVNDV1hFNW9WRDlzM1NxQkZWUl92UWpXSnAtRlJJVW5WRm9TSndXN3NYc0FIVUhSWjlKbGMzRdIBwgFBVV95cUxQYXNoLXZ0QUsyVUVlekZrVGZfX0NMRFR2dTRjZ0ZFdkcwUE5EOUJ6SnpsQkltUDI4bnhjTXVlZlVqbUUzMHZEZFlGTEhya1VkamhSOC1iSXlYZ0p0b2lUU21ybzBCZndZS2dVWVFPSFZySW5xMHdqdEkxS1NkMVNsUUVOTldXeUp1S3Nob3VSLTc0Z1RDZVZZSTJTX3BuNkRUQWUxQVdkTWNQRzdDN0g4OUJ6aVRPWk12REs1NThnOVM2QQ?oc=5",
+      "codigo": "1247fa844b",
+      "rubro": "NOTICIA",
+      "extracto": null,
+      "estado": "error",
+      "error": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci61Ru2L46BqeWLzt46yo, path: /v1/messages, type: invalid_request_error)"
+    },
+    {
+      "id": "f42b1e8ace",
+      "tipo": "noticia",
+      "norma_id": "NOTICIA · YPF",
+      "emisor": "Diario Río Negro",
+      "epigrafe": "YPF rompió su propio récord en Vaca Muerta y perforó el pozo horizontal más extenso de la cuenca",
+      "fecha_bo": "2026-12-16",
+      "url_fuente": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOckZXR0x1WGpoRjdqTmw4VHBqdWI1S0dqZHg3bGl5M0VZeGxMM0wxcHpUNzJheEh0Uk1lYlp6MW9ZX1Qyc2RiQ0pnMGtLMUVDLVFCQTlMM2Z3OHBkRkMtMmwtSFZKSXZ2RVJsM2dsZGMzSDVOaTdzbkdkZUhsbW9taWFjT1pDMVozZU12V2hiV3Z4bHJpQzVsUUN2dGk1Unh2U3JmUlFxclhPNjJWb3pabkg5cmFQb2djaGxINFNTN1QtQkRUeFNlc0FWbnVoLVI4alB2d21fMkvSAeABQVVfeXFMTzBMOVBjZEFvdGRUVk1MLUJ6ZFF1OGl0VE0zZ2NvNEcxbjl3U3ljUEVkYVZVaEhheXhhSk1lZldyZ1NCQXpqLWRYOG5jb3hpRTN4UVV4N0duQ25ZeWFrWFY1aklwY2VfakFJbmtFdFRiUlBoV0pob1l6aGU5YjVLeTA1N0RyWUdsTWgwYVIzQU5fb2c3X3FEa2lWSUVkWXJZbHliTjAxTzdQT2s2WWZlejFhSGFXczZKUHpLN0cwOVdIZ3pKMTJ4OWVSZ2pkc1lwdUVLY1BhamRSaFhrSzA2MlI?oc=5",
+      "codigo": "f42b1e8ace",
+      "rubro": "NOTICIA",
+      "extracto": null,
+      "estado": "error",
+      "error": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci61Rud3gZrDYf9wgdQ2k, path: /v1/messages, type: invalid_request_error)"
     },
     {
       "id": "e473696de2",
@@ -144,7 +144,7 @@
       "rubro": "NOTICIA",
       "extracto": null,
       "estado": "error",
-      "error": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci4orr6GCiPUXFzGp1fG5, path: /v1/messages, type: invalid_request_error)"
+      "error": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci61RvCmXA8RFLd8P1WT9, path: /v1/messages, type: invalid_request_error)"
     },
     {
       "id": "7ba246ce34",
@@ -158,21 +158,63 @@
       "rubro": "NOTICIA",
       "extracto": null,
       "estado": "error",
-      "error": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci4orrVKxeikt7S3Eek24, path: /v1/messages, type: invalid_request_error)"
+      "error": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci61RvoUukJgKQvHvpddL, path: /v1/messages, type: invalid_request_error)"
     },
     {
-      "id": "61e8aa6a30",
+      "id": "d9dcc79d2f",
       "tipo": "noticia",
       "norma_id": "NOTICIA · VACA MUERTA",
-      "emisor": "Infobae",
-      "epigrafe": "Antes de su encuentro con Bessent, Caputo se reunió con el secretario de Energía de EE.UU para analizar nuevas inversiones en Vaca Muerta",
+      "emisor": "APN La Pampa",
+      "epigrafe": "Vaca Muerta: Provincia y municipios trabajan para generar nuevas oportunidades de inversión y empleo",
       "fecha_bo": "2026-12-15",
-      "url_fuente": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPMEFYdm9sX3o3aDUxc1hpc2t4TW5EekRNNEVFYTNnSlBOZXF6SlhhWEt6aHNrMFFQd19weHEwazBFRDVIYVZxZ243aTBSTl9NYVlIZUNPSndtNjBpa2h3YW5jVEU5SzJkV3dYVW43czFZSlNxeVZWY19TTmEtUVZyVEZ6M2pvVlEwcHNkS0E0ZjhDMk91ODRpZmVWSDE4Z1N1Xzc3V09fV19oUHRpYlRiamhZXzBqd2NxcElXUnJBaFh3UGtlT2ZjTXpDckVZM3g0QS1GblRXNnMtMWMwczdPTVBoZ9IB_gFBVV95cUxOdVRtNV9PZXdKY2d1czdEdWVnTWM2MFN5TW94YVZYTkVTRzRlQjV5dE01aUsxaFFFc0p2ZXM2dHBSRkpJMkttZlRoOVlMWUE3N19vQk5HWGxCcElEWTlDdEFfbnhsWlZVUU5TZVUtYkl0RGlWOXlXamVSTGNLQTlfOWNKLUg5Qy1IR2dXY1MzUVlVSEJlcVVrcWlPbE5LNGxibWlvTEg3YjFweGdfS09ZTHlIRkZ0cE03X1BacGRNQTdpVHhJaFFYYUVOVmd4dk5OTzdCWjRrOV8xYmY2cmZFdjBDd1Y0T01iQjNRcVVOMi1PVS1WYVZmcU5QbkFWUQ?oc=5",
-      "codigo": "61e8aa6a30",
+      "url_fuente": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQbFZwTHp6ZE92RTJ2RU9HOTdyeVNXanFuenZHdWhrZUVLbmdtdmJXQUJoOUFZUDNfZzZwZkpvanpZRTAzYW15ZkxDZnBSakxUQ0F5MHZsX0xpTTBoOTY0MkszTUlsLWFCbmtQZjdKVEhteERoODcwNlJYRFJuQ3dadThNSkkzSHpnN2JmNnhUZkQ5TjZmVEdRajJPXzRZZWR5dFVTVU1UUWNmQmlYR055LW5QbDA3STJ1eWFfZkhhdkV3U1NlekZNTUo1OVZXNVVSWXNuVG5HNGFTYTdqbVNwTg?oc=5",
+      "codigo": "d9dcc79d2f",
       "rubro": "NOTICIA",
       "extracto": null,
       "estado": "error",
-      "error": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci4orrsPoXMbcvdSYENaK, path: /v1/messages, type: invalid_request_error)"
+      "error": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci61RwQSpYXcxJZ54ztSo, path: /v1/messages, type: invalid_request_error)"
+    },
+    {
+      "id": "597feb3107",
+      "tipo": "noticia",
+      "norma_id": "NOTICIA · VACA MUERTA",
+      "emisor": "La Arena",
+      "epigrafe": "Vaca Muerta: Ziliotto encabezó reunión con intendentes",
+      "fecha_bo": "2026-12-15",
+      "url_fuente": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPY1Z2bUkxWDlNODRVYXYzbnJqNkc2VWdONTdMUVEzRUpuNlpxdzd4a1Z4ZjhETkE2RUpMZXNwSUlpS2RraGhjYUxMNVpFcFlZalVuVldKa1hPTWNycGhPRWI0MnZMbURPcWk2Mm8zNmNzbnp0LTlwUzBvT0xJZ3FJX1QwZ1htZG1XT1NKSXJZRmM5VlJQTGdNRFI5WFd1UlBIdFhfYUR3?oc=5",
+      "codigo": "597feb3107",
+      "rubro": "NOTICIA",
+      "extracto": null,
+      "estado": "error",
+      "error": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci61Rx2f3efgbfzdin4iz, path: /v1/messages, type: invalid_request_error)"
+    },
+    {
+      "id": "2d8c8cfbf6",
+      "tipo": "noticia",
+      "norma_id": "NOTICIA · VACA MUERTA",
+      "emisor": "Ambito",
+      "epigrafe": "Arena para Vaca Muerta: jueza frenó proyecto en Provincia, hay zona de conflicto en Entre Ríos y crecen alertas",
+      "fecha_bo": "2026-12-16",
+      "url_fuente": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxObW1CVVdNcTdsMFV4bmZnaVJrWkp1aWRXbE5QelM2bEdTaS1rSW0yY3dibjdFSHBXekYyRmFQS0pCU2Z1eGhjMjJzNF93WW1mb0txSklnbTU0S0ViMzlPcHNwNDVpVVM0eDFCaUk2TVpZR3kwdmhKMGMwTW9JLXh5dUN1WXdkdUJteG1VZnNxU1NSSHhMYlZqTUs4N3lFWV9wSEQwWk9JY3VERVFDNGZvZEJ6aWZ2a0NzNnpkeWJJUzdRWUdjc21vcQ?oc=5",
+      "codigo": "2d8c8cfbf6",
+      "rubro": "NOTICIA",
+      "extracto": null,
+      "estado": "error",
+      "error": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci61Rxds1bHNxoxo7jRmS, path: /v1/messages, type: invalid_request_error)"
+    },
+    {
+      "id": "48efa685f1",
+      "tipo": "noticia",
+      "norma_id": "NOTICIA · VACA MUERTA",
+      "emisor": "Clarin.com",
+      "epigrafe": "Fuerte puja política entre Río Negro y Neuquén por un tribunal vital para los negocios de Vaca Muerta",
+      "fecha_bo": "2026-12-16",
+      "url_fuente": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOakNpZ1NfX3p1czVpY1gyX0ZXbHNjbHVWenExRE1FdTFjcEZfUDVVSTVxYmdNVHdzQm0wRDlVRkNCQmVWMmY4LS1tTDdpZm1LbjNpMDI0Z3JfczZHTFFuZGkzNmhSRFphTjF2WkZRQjZwVHlJalZjbGgtcFBWVkM5Z01pd1AzaHpRWmxBTHlBaWtTSmtzNU9oTHJTeDVDTlpYaXlXSWZaRmVWbWNnSVlhME45X0JLNm5FMzZkQjhLdWdKQQ?oc=5",
+      "codigo": "48efa685f1",
+      "rubro": "NOTICIA",
+      "extracto": null,
+      "estado": "error",
+      "error": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci61RyF5UxvthCUppaixf, path: /v1/messages, type: invalid_request_error)"
     },
     {
       "id": "12ad214cae",
@@ -186,7 +228,7 @@
       "rubro": "NOTICIA",
       "extracto": null,
       "estado": "error",
-      "error": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci4orsHStfQ624phzi6MC, path: /v1/messages, type: invalid_request_error)"
+      "error": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci61RypJsZcr6Mz9S416n, path: /v1/messages, type: invalid_request_error)"
     },
     {
       "id": "acee1115f7",
@@ -200,21 +242,7 @@
       "rubro": "NOTICIA",
       "extracto": null,
       "estado": "error",
-      "error": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci4orsgkodxZvNiT1tkCU, path: /v1/messages, type: invalid_request_error)"
-    },
-    {
-      "id": "de6399e226",
-      "tipo": "noticia",
-      "norma_id": "NOTICIA · SECRETARÍA DE ENERGÍA",
-      "emisor": "ADNSUR",
-      "epigrafe": "Gas propano: Energía instrumentó el bono electrónico con el que compensa a las productoras y que servirá para pagar retenciones",
-      "fecha_bo": "2026-12-15",
-      "url_fuente": "https://news.google.com/rss/articles/CBMiogJBVV95cUxPbDQxUUtuSmtzZloxTmhFSndTZUdaTmFrbGRwVE9jcWhKOGppakoxbDQ5Rmt4cEprWmVYMjI3STVNZ1dBdlduQkxBSFg2alhmb0RBOXctRWhrWS1SWDRrRFJkQjhKVnNodHpJNzhxVWpuZEh0SzloWFR4UDNIdjZkS0FoQ2tDeG90YjRRWmwyX3JCbFNxX3cxNU8tMUczNjVUZGJ2UW1CeTdVeEg0aGh0VTJtV3lEb3RVMWpBVXJDMlFqTVRGM1ZjREpmdm1qVWNwWmRnVGwzZFJyU1R4YjF1bnhrd0tpNy1la0dRVURfYkJnVHhwa0tOUDlibFRUTGtRd05WUW12TVRXZ3NmQ1ZLUkNlSTVaSDdHXzZFYlR6LXE0Zw?oc=5",
-      "codigo": "de6399e226",
-      "rubro": "NOTICIA",
-      "extracto": null,
-      "estado": "error",
-      "error": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci4ort9nSVhGV6L9C6xk7, path: /v1/messages, type: invalid_request_error)"
+      "error": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci61RzQ2xhjzanD83wwJT, path: /v1/messages, type: invalid_request_error)"
     },
     {
       "id": "9afe7866c5",
@@ -228,21 +256,7 @@
       "rubro": "NOTICIA",
       "extracto": null,
       "estado": "error",
-      "error": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci4ortYMEgHkj2GteiBwB, path: /v1/messages, type: invalid_request_error)"
-    },
-    {
-      "id": "ab393426e6",
-      "tipo": "noticia",
-      "norma_id": "NOTICIA · SECRETARÍA DE ENERGÍA",
-      "emisor": "La Noticia 1",
-      "epigrafe": "Tarifas de luz en Provincia: aprueban aumentos retroactivos de hasta un 4%",
-      "fecha_bo": "2026-12-15",
-      "url_fuente": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPV3lFdGhRUi1aWEdnVmJ1Y3ZwaTZaempBY1lHWDlqaW5VMklYYmpIbUlHQXoyWUl0NER3S3EzdU9BRHlpaGFaX3JpUUtaRjFyUXlVN2ZRM25aSkZMUWJQYVNnb0x6TmNtZUdyVUNwdklaODdwOGdZNkttNlZOWXJFUC14d29NbWZRa1VLVUhkVUR3SjZBTEdhVmZsRUc0RkxBQURIamM3eENsQkk?oc=5",
-      "codigo": "ab393426e6",
-      "rubro": "NOTICIA",
-      "extracto": null,
-      "estado": "error",
-      "error": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci4ortwQoKi6uCt2QyNwb, path: /v1/messages, type: invalid_request_error)"
+      "error": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci61RzxmJTGVeipZeDRh2, path: /v1/messages, type: invalid_request_error)"
     },
     {
       "id": "9eea0d8726",
@@ -256,7 +270,21 @@
       "rubro": "NOTICIA",
       "extracto": null,
       "estado": "error",
-      "error": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci4oruPT6ZEeDPAhqXQot, path: /v1/messages, type: invalid_request_error)"
+      "error": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci61S1Xzb5nY4TEVkv2U2, path: /v1/messages, type: invalid_request_error)"
+    },
+    {
+      "id": "de6399e226",
+      "tipo": "noticia",
+      "norma_id": "NOTICIA · SECRETARÍA DE ENERGÍA",
+      "emisor": "ADNSUR",
+      "epigrafe": "Gas propano: Energía instrumentó el bono electrónico con el que compensa a las productoras y que servirá para pagar retenciones",
+      "fecha_bo": "2026-12-15",
+      "url_fuente": "https://news.google.com/rss/articles/CBMiogJBVV95cUxPbDQxUUtuSmtzZloxTmhFSndTZUdaTmFrbGRwVE9jcWhKOGppakoxbDQ5Rmt4cEprWmVYMjI3STVNZ1dBdlduQkxBSFg2alhmb0RBOXctRWhrWS1SWDRrRFJkQjhKVnNodHpJNzhxVWpuZEh0SzloWFR4UDNIdjZkS0FoQ2tDeG90YjRRWmwyX3JCbFNxX3cxNU8tMUczNjVUZGJ2UW1CeTdVeEg0aGh0VTJtV3lEb3RVMWpBVXJDMlFqTVRGM1ZjREpmdm1qVWNwWmRnVGwzZFJyU1R4YjF1bnhrd0tpNy1la0dRVURfYkJnVHhwa0tOUDlibFRUTGtRd05WUW12TVRXZ3NmQ1ZLUkNlSTVaSDdHXzZFYlR6LXE0Zw?oc=5",
+      "codigo": "de6399e226",
+      "rubro": "NOTICIA",
+      "extracto": null,
+      "estado": "error",
+      "error": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci61S29wruUQodXGK2B7v, path: /v1/messages, type: invalid_request_error)"
     },
     {
       "id": "9c4f34b7e8",
@@ -270,7 +298,35 @@
       "rubro": "NOTICIA",
       "extracto": null,
       "estado": "error",
-      "error": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci4oruoWBKBdzN8ijzyJ6, path: /v1/messages, type: invalid_request_error)"
+      "error": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci61S2n9vck48NUi3ssDx, path: /v1/messages, type: invalid_request_error)"
+    },
+    {
+      "id": "c2ac046ca4",
+      "tipo": "noticia",
+      "norma_id": "NOTICIA · MARINA MERCANTE CABOTAJE",
+      "emisor": "DeGremiales.com",
+      "epigrafe": "Conductores navales alertaron por la desregulación del cabotaje y reclamaron a los gobernadores que defiendan la Marina Mercante",
+      "fecha_bo": "2026-12-15",
+      "url_fuente": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOQk1vbms5VTJoLW9LM3NXUEtkelJ3VlNyM25Wbm00U012Xy0tZXlSY2hOWUJ6eVBxM1hrWW5xenBmcWl2Tk9PaUN6UTU0cXB3Ym9FZl9UMmxyRzVMY1hPTEs1QzI0MEJTR29GOEtESmJ3aGlzUnJUZzJwT0hHVU9tQjZINlVkSTBablI4aXRFZ0R5dXhlaDNwRVpYb3oybVk5MlV3WWNzQXNxT1o1TDEwa3FhaXdJeUdXY0o4ZEhEQ0ZlNlY4ajBhdmd1dTRLeWliT0FFc0dsa3c2bkJaa0RQZl9NbkgtemZDSlFTTjZsMERyaWc?oc=5",
+      "codigo": "c2ac046ca4",
+      "rubro": "NOTICIA",
+      "extracto": null,
+      "estado": "error",
+      "error": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci61S3MP87h34ZghihVyE, path: /v1/messages, type: invalid_request_error)"
+    },
+    {
+      "id": "c9b66ec4af",
+      "tipo": "noticia",
+      "norma_id": "NOTICIA · MARINA MERCANTE CABOTAJE",
+      "emisor": "Transporte y Energía",
+      "epigrafe": "Diputados debate en comisiones la apertura del cabotaje argentino a buques extranjeros",
+      "fecha_bo": "2026-12-14",
+      "url_fuente": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxObmxvUkNUNUw0V0dJbG9pMklpOGgxTzVjVVI0a1d1TkVZVlVJUGJhTC1ZZ1VJMUI4V2xDZ3k3cXp5Nk1CNGJ5aGt0QXQwVTQ3RmdPeEgtbUQxUW5QSHlYank2MFlnT3FCSVYxWFRnWHJmYmRrdHlIbzR6djluS000UFozNkhqNExNaVRiODRIOUVkT2w3djdCLTZDTDNMenBqLXJsT2g4NWVndUJ1cUwwQkwyUW9ZU3lmLWZSdWNZeE9yOGhPZGhFWXV0cWItWlBjcHFvcA?oc=5",
+      "codigo": "c9b66ec4af",
+      "rubro": "NOTICIA",
+      "extracto": null,
+      "estado": "error",
+      "error": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci61S3yLTQtKAaGK9EQMY, path: /v1/messages, type: invalid_request_error)"
     },
     {
       "id": "487e8810d2",
@@ -284,7 +340,7 @@
       "rubro": "NOTICIA",
       "extracto": null,
       "estado": "error",
-      "error": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci4orvBaAJnNkrw8VRDUa, path: /v1/messages, type: invalid_request_error)"
+      "error": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci61S58YVUFzStzNoDRa1, path: /v1/messages, type: invalid_request_error)"
     }
   ]
 }
